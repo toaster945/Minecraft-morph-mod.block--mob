@@ -1,0 +1,1 @@
+Basically, This mod lets you change into a Minecraft Bedrock block or mob, Now if you plan on some Hide-and-seek with somebody, you most likely would want them to download the mod because if you have it downloaded and they dont, they will see you if you morphed.
